@@ -1,0 +1,10 @@
+{
+  "data_source": "Synthetic demonstration data; not field-validated",
+  "rows": 2200,
+  "test_rows": 440,
+  "seed": 42,
+  "accuracy": 1.0,
+  "cost_rows": 3500,
+  "cost_test_rows": 700,
+  "cost_mae_inr": 1069.6352863232023
+}

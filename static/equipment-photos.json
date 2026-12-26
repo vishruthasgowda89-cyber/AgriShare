@@ -1,0 +1,114 @@
+{
+  "Tractor 45 HP": {
+    "src": "/static/photos/tractor.webp",
+    "credit": "Cl\u00e9ment Bardot",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahindra_Tractor,_India.jpg",
+    "title": "Mahindra Tractor, India.jpg"
+  },
+  "Mini Tractor": {
+    "src": "/static/photos/mini-tractor.webp",
+    "credit": "Mick from Northamptonshire, England",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kubota_Small_Tractor_-_Flickr_-_mick_-_Lumix.jpg",
+    "title": "Kubota Small Tractor - Flickr - mick - Lumix.jpg"
+  },
+  "Power Tiller": {
+    "src": "/static/photos/power-tiller.webp",
+    "credit": "Green",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Rotary_tiller_compact.jpg",
+    "title": "Rotary tiller compact.jpg"
+  },
+  "Rotavator": {
+    "src": "/static/photos/rotavator.webp",
+    "credit": "Fallaner",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rotary_tiller_Cedrus_GL03.jpg",
+    "title": "Rotary tiller Cedrus GL03.jpg"
+  },
+  "MB Plough": {
+    "src": "/static/photos/mb-plough.webp",
+    "credit": "Keith Edkins",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kverneland_LD85_reversible_plough_-_geograph.org.uk_-_845537.jpg",
+    "title": "Kverneland LD85 reversible plough - geograph.org.uk - 845537.jpg"
+  },
+  "Cultivator": {
+    "src": "/static/photos/cultivator.webp",
+    "credit": "Dwight Sipler",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Perfecta_II_field_cultivator_1.jpg",
+    "title": "Perfecta II field cultivator 1.jpg"
+  },
+  "Seed Drill": {
+    "src": "/static/photos/seed-drill.webp",
+    "credit": "Disc Harrow Seed Drill",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Disc_Harrow_Seed_Drill.jpg",
+    "title": "Disc Harrow Seed Drill.jpg"
+  },
+  "Rice Transplanter": {
+    "src": "/static/photos/rice-transplanter.webp",
+    "credit": "Ash901",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Redlands_Rice-Transplanter-RP824.png",
+    "title": "Redlands Rice-Transplanter-RP824.png"
+  },
+  "Power Sprayer": {
+    "src": "/static/photos/power-sprayer.webp",
+    "credit": "Dwight Sipler from Stow, MA, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spraying_the_tomatoes_(7871762170).jpg",
+    "title": "Spraying the tomatoes (7871762170).jpg"
+  },
+  "Water Pump": {
+    "src": "/static/photos/water-pump.webp",
+    "credit": "Anniwinner",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Water_pumping_machine.jpg",
+    "title": "Water pumping machine.jpg"
+  },
+  "Power Weeder": {
+    "src": "/static/photos/power-weeder.webp",
+    "credit": "Ash901",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mini_Tiller.png",
+    "title": "Mini Tiller.png"
+  },
+  "Combine Harvester": {
+    "src": "/static/photos/combine-harvester.webp",
+    "credit": "Sixtybolts",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Punjab_930_combine_in_India.jpg",
+    "title": "Punjab 930 combine in India.jpg"
+  },
+  "Multi Crop Thresher": {
+    "src": "/static/photos/multi-crop-thresher.webp",
+    "credit": "abhiriksh",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maka_(Maize)_preparation_on_threshing_machine_at_Chinawal.jpg",
+    "title": "Maka (Maize) preparation on threshing machine at Chinawal.jpg"
+  },
+  "Straw Baler": {
+    "src": "/static/photos/straw-baler.webp",
+    "credit": "Glendon Kuhns",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_Squre_Baler_with_Norden_Mfg_Bale_Accumulator.jpg",
+    "title": "Small Squre Baler with Norden Mfg Bale Accumulator.jpg"
+  }
+}
